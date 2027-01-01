@@ -8,6 +8,7 @@ A static Veyro website and ecosystem dashboard, including a browser-based AI wor
 - `app.html` — Veyro browser model workspace
 - `https://veyrohq.github.io/` — Veyro ecosystem dashboard
 - `https://veyrohq.github.io/AI/Workspace/` — Veyro AI chat workspace
+- `https://veyrohq.github.io/VeyroMath/` — Veyro Math browser toolkit
 - `https://veyrohq.github.io/VeyroAI/WorkSpace/` — workspace information and steps
 - `Landing/page/`, `AI/WorkSpace/`, `VeyroAI/WorkSpace/`, and `VeyroAI/Ai/Workspace/` remain as compatible aliases
 
@@ -24,6 +25,8 @@ The workspace provides five browser-based model profiles:
 Veyro 5.2, 6.2, and 6.3 are usable profiles, not separately trained Veyro foundation models and not frontier or GPT models. The selected model downloads on first use; prompts and conversations are processed in the browser and are not sent to an AI API. These profiles do not require API keys. A modern browser and an internet connection are required to load the model and its runtime.
 
 Recent conversations are saved in the current browser's local storage. Users can search, reopen, rename, and delete chats on that device. This is not account-based or cross-device synchronization.
+
+Veyro Math currently includes a local expression calculator, fraction simplifier, one-variable linear equation solver, and descriptive statistics. Calculus, graphing, geometry, and advanced symbolic algebra are not implemented yet.
 
 Custom plugins are instruction sets saved in that browser's local storage. They do not execute code or connect to external services.
 
