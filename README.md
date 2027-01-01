@@ -1,14 +1,14 @@
 # VeyroAI
 
-A static website for VeyroAI, including a browser-based AI workspace with five model profiles.
+A static Veyro website and ecosystem dashboard, including a browser-based AI workspace with five model profiles.
 
 ## Pages
 
-- `index.html` — VeyroAI destination chooser
+- `index.html` — Veyro ecosystem dashboard
 - `app.html` — Veyro browser model workspace
-- `https://kiramoon1348-creator.github.io/veyroai-site/` — destination chooser
-- `https://kiramoon1348-creator.github.io/veyroai-site/AI/Workspace/` — Veyro AI chat workspace
-- `https://kiramoon1348-creator.github.io/veyroai-site/VeyroAI/WorkSpace/` — workspace information and steps
+- `https://veyrohq.github.io/` — Veyro ecosystem dashboard
+- `https://veyrohq.github.io/AI/Workspace/` — Veyro AI chat workspace
+- `https://veyrohq.github.io/VeyroAI/WorkSpace/` — workspace information and steps
 - `Landing/page/`, `AI/WorkSpace/`, `VeyroAI/WorkSpace/`, and `VeyroAI/Ai/Workspace/` remain as compatible aliases
 
 ## AI models and privacy
@@ -22,6 +22,8 @@ The workspace provides five browser-based model profiles:
 - **Veyro 6.3** is an image-capable style profile powered by Qwen 3.5 weights, with stronger step-by-step reasoning and coding instructions.
 
 Veyro 5.2, 6.2, and 6.3 are usable profiles, not separately trained Veyro foundation models and not frontier or GPT models. The selected model downloads on first use; prompts and conversations are processed in the browser and are not sent to an AI API. These profiles do not require API keys. A modern browser and an internet connection are required to load the model and its runtime.
+
+Recent conversations are saved in the current browser's local storage. Users can search, reopen, rename, and delete chats on that device. This is not account-based or cross-device synchronization.
 
 Custom plugins are instruction sets saved in that browser's local storage. They do not execute code or connect to external services.
 
