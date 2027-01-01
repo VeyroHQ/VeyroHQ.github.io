@@ -28,6 +28,8 @@ Recent conversations are saved in the current browser's local storage. Users can
 
 Veyro Math currently includes a local expression calculator, fraction simplifier, one-variable linear equation solver, and descriptive statistics. Calculus, graphing, geometry, and advanced symbolic algebra are not implemented yet.
 
+Veyro Website Maker is available through the AI workspace website mode. It can generate a standalone HTML page, preview it in a sandboxed frame, and download or copy its code. Publishing and custom-domain hosting are not included.
+
 Custom plugins are instruction sets saved in that browser's local storage. They do not execute code or connect to external services.
 
 ## Hosting
